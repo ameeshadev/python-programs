@@ -1,0 +1,14 @@
+# TYPE CONVERSION
+
+# IMPLICIT
+A=22
+B=55.4
+C=A+B
+print(C)
+print(type(C))
+
+# EXPLICIT
+a=10.8
+b=int(a)
+print(b)
+print(type(b))
