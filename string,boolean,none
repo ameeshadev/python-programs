@@ -1,0 +1,14 @@
+# string
+name="ameesha"
+village="karalapadu"
+print(name)
+print(type(name))
+# Boolean
+a=10
+b=20
+print(a<b)
+print(type(a<b))
+# None
+x=None
+print(x)
+print(type(x))
