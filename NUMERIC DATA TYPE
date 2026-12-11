@@ -1,0 +1,15 @@
+# NUMERIC DATA TYPE
+# INTEGER
+age=20
+marks=95
+print(age)
+print(type(age))
+# float
+height=5.4
+price=99.50
+print(height)
+print(type(height))
+# complex
+x=3+5j
+print(x)
+print(type(x))
