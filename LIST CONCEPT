@@ -1,0 +1,28 @@
+
+# copy a list
+list1=numbers.copy()
+print(list1)
+
+# clear() method
+numbers.clear()
+print(numbers)
+
+# extend() method
+fruits = ['apple', 'banana', 'cherry']
+
+cars = ['Ford', 'BMW', 'Volvo']
+
+fruits.extend(cars)
+print(fruits)
+
+# insert() method
+fruits.insert(1,"orange")
+print(fruits)
+
+# pop() method
+fruits.pop(4)
+print(fruits)
+
+# reverse() method
+fruits.reverse()
+print(fruits)
