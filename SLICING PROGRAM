@@ -1,0 +1,15 @@
+# string concept
+txet="I am learning python programming."
+print(txet)
+
+# slicing concept
+print(txet[2:13])
+
+# slice from the start
+print(txet[5:])
+
+# slice to the end
+print(txet[:20])
+
+# Negative Indexing
+print(txet[-12:-1])
