@@ -1,0 +1,7 @@
+# string format
+# In variable concept we cannot add string to numbers
+# But in string format we can add by using "f-string".
+
+age=20
+name=f"My Name Is Ameesha I am {age} Years Old."
+print(name)
