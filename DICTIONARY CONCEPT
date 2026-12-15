@@ -1,0 +1,26 @@
+# dictionary concept
+# Dictionaries are used to store data values in key:value pairs.
+
+#A dictionary is a collection which is ordered*, changeable and do not allow duplicates.
+dict1={
+    "name":"ameesha",
+    "age":20,
+    
+}
+print(dict1)
+# accessing dict items
+a=dict1["age"]
+print(a)
+# we also use get() method
+a=dict1.get("name")
+print(a)
+# changing dict elements
+dict1["age"]=21
+print(dict1)
+# adding values
+dict1["subject"]="python"
+print(dict1)
+
+# removing elements
+dict1.pop("subject")
+print(dict1)
