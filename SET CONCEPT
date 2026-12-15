@@ -1,0 +1,14 @@
+set1={"python","java","SQL","python"}
+print(set1)
+# adding set elements we use add() method.
+set1.add("C")
+print(set1)
+# removing elements we use remove() method.
+set1.remove("SQL")
+print(set1)
+# joining sets by using union() method
+set2 = {"a", "b", "c"}
+set3 = {1, 2, 3}
+
+set4 = set2.union(set3)
+print(set4)
