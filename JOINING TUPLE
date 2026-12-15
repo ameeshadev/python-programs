@@ -1,0 +1,9 @@
+# Joining tuple elements
+tuple1=("python","java","SQL")
+
+tuple2=(1,2,3)
+tuple3=tuple1+tuple2
+print(tuple3)
+# multiple times
+tuple4=tuple1*2
+print(tuple4)
