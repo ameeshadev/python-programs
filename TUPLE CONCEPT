@@ -1,0 +1,15 @@
+# tuple concept
+# tuple is a collection and ordered and unchangeable
+tuple1=("ameesha","honey","python")
+print(tuple1)
+
+# accessing tuple by using slicing
+print(tuple1[0])
+# negative indexing
+print(tuple1[-2])
+# adding items in tuple
+# tuple is a immutable so does not add items tuple directley
+# so convert tuple into list
+tuple2=list(tuple1)
+tuple2.append("programming")
+print(tuple2)
