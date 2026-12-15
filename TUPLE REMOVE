@@ -1,0 +1,11 @@
+# removing tuple elements
+tuple1=("python","programming","language")
+# tuple is immutable so convert tuple into list
+tuple2=list(tuple1)
+tuple2.remove("language")
+print(tuple2)
+
+# by using del keyword  we remove the tuple elements
+del tuple1
+print(tuple1)
+# It is raising error so we dont want to use this keyword
