@@ -1,0 +1,9 @@
+# Tuple method
+# count() method
+tuple1=("python","java","SQL","python")
+a=tuple1.count("python")
+print(a)
+
+# index() method
+b=tuple1.index("java")
+print(b)
